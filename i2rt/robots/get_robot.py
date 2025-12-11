@@ -22,7 +22,7 @@ def get_encoder_chain(can_interface: CanInterface) -> EncoderChain:
 
 def get_yam_robot(
     channel: str = "can0",
-    gripper_type: GripperType = GripperType.CRANK_4310,
+    gripper_type: GripperType = GripperType.LINEAR_4310,
     zero_gravity_mode:bool = True,
 ) -> MotorChainRobot:
     with_gripper = True
